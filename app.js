@@ -37,17 +37,8 @@
     $$('video[data-auto]:not(.slide video)').forEach(v => vo.observe(v));
   }
 
-  /* topo, progresso, parallax, curvas e botão flutuante */
-  const topo = $('#topo'), barra = $('#progress'), flut = $('#flut'), flut2 = $('#flut2');
-  const msgs = {};
-  $$('[data-wa]').forEach(s => { const a = $('a[href*="api.whatsapp.com"]', s); if (a && !a.closest('.acts')) msgs[s.id || s.dataset.wa] = a.href; });
-  const base = flut.href.split('&text=')[0], ola = 'Olá, Reyla! Vim pelo site do Studio Rê. ';
-  const txt = t => base + '&text=' + encodeURIComponent(ola + t);
-  msgs.diferenciais = txt('Vi as suas especializações (LedLash e saúde ocular) e gostaria de saber mais.');
-  msgs.experiencia = txt('Gostaria de saber mais sobre o atendimento e a biossegurança do studio.');
-  msgs.catalogo = txt('Estou vendo o catálogo de procedimentos e gostaria de ajuda para escolher.');
-  msgs.local = txt('Gostaria de confirmar a localização do studio.');
-  msgs.inicio = flut.href;
+  /* topo, progresso, parallax e menu ativo */
+  const topo = $('#topo'), barra = $('#progress');
   let pend = false;
   const rolar = () => {
     pend = false;
@@ -59,12 +50,7 @@
     }
     let atual = 'inicio';
     $$('[data-wa]').forEach(s => { if (s.getBoundingClientRect().top < h * .55) atual = s.id || s.dataset.wa; });
-    if (msgs[atual]) flut.href = msgs[atual];
     $$('#menu a:not(.btn)').forEach(a => a.getAttribute('href') === '#' + atual ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
-    const fr = $('#form').getBoundingClientRect(), noForm = fr.top < h * .85 && fr.bottom > h * .2;
-    const cr = $('.ctrl').getBoundingClientRect(), noCarro = innerWidth <= 820 && cr.top < h && cr.bottom > h * .45;
-    const some = noForm || noCarro || (innerWidth <= 820 && y < h * .7);
-    flut.classList.toggle('oculto', some); flut2.classList.toggle('oculto', some);
   };
   addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(rolar); } }, { passive: true });
   addEventListener('resize', rolar); rolar();
@@ -74,7 +60,7 @@
   const menu = abre => {
     topo.classList.toggle('aberto', abre); burger.setAttribute('aria-expanded', abre); $('.rot', burger).textContent = abre ? 'Fechar' : 'Menu';
     document.documentElement.classList.toggle('travado', abre);
-    $$('main, footer, #flut, #flut2').forEach(e => (e.inert = abre));
+    $$('main, footer').forEach(e => (e.inert = abre));
   };
   burger.addEventListener('click', () => menu(!topo.classList.contains('aberto')));
   $$('#menu a').forEach(a => a.addEventListener('click', () => menu(false)));
@@ -150,7 +136,7 @@
       partir(t); t.classList.add('tit');
     });
     const alvos = $$(['main .sec h3:not(.sub)', 'main .sec h4:not(.item h4)', 'main .sec p', 'main .sec li', 'main .sec tr', 'main .sec .cta', 'main .sec .tabs', '#form label', '#form button', '.faixa li', 'footer .f-grid > *'].join(','))
-      .filter(e => !e.classList.contains('rv') && !e.closest('dialog, .depo, .vitrine, .ctrl, .arraste'));
+      .filter(e => !e.classList.contains('rv') && !e.closest('dialog, .depo, .vitrine, .ctrl'));
     const so = new IntersectionObserver(es => es.forEach(e => {
       if (!e.isIntersecting) return;
       const el = e.target; so.unobserve(el);
@@ -256,4 +242,26 @@
     $('#r-wa').href = base + '&text=' + encodeURIComponent(msg);
     $('#resumo').showModal();
   });
+
+  /* depoimentos: avança uma página por vez, a última sempre completa */
+  const quadro = $('#depos'), cartas = $$('.depo', quadro);
+  let pag = 0;
+  const mural = () => {
+    const n = +getComputedStyle(quadro).getPropertyValue('--n') || 1, total = Math.ceil(cartas.length / n);
+    pag = Math.max(0, Math.min(pag, total - 1));
+    const ini = Math.min(pag * n, cartas.length - n);
+    quadro.style.setProperty('--i', ini);
+    cartas.forEach((c, k) => (c.inert = k < ini || k >= ini + n));
+    $('#d-num').textContent = `${pag + 1} de ${total}`;
+    $('#d-ant').disabled = pag === 0; $('#d-prox').disabled = pag === total - 1;
+  };
+  $('#d-ant').addEventListener('click', () => { pag--; mural(); });
+  $('#d-prox').addEventListener('click', () => { pag++; mural(); });
+  $('#mural').addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); pag += e.key === 'ArrowLeft' ? -1 : 1; mural(); } });
+  let porVez = 0;
+  addEventListener('resize', () => {
+    const n = +getComputedStyle(quadro).getPropertyValue('--n');
+    if (n !== porVez) { pag = 0; porVez = n; mural(); }
+  });
+  porVez = +getComputedStyle(quadro).getPropertyValue('--n'); mural();
 })();

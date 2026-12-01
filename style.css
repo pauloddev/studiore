@@ -236,6 +236,10 @@ html:not(.js) #d-ctrl,.ctrl[hidden]{display:none}
 .full{grid-column:1/-1}
 #form label{font-weight:700;font-size:.85rem;color:var(--tinta);min-width:0}
 #form input:not([type=checkbox]),#form select{display:block;width:100%;min-width:0;height:54px;margin-top:6px;padding:0 14px;border:1px solid #8d7692;border-radius:var(--rb);background:#fff;font:500 1rem var(--sans);color:var(--tinta)}
+/* iPhone: o campo de data tem largura própria no Safari e vazava do formulário */
+#form input[type=date]{-webkit-appearance:none;appearance:none;max-width:100%;line-height:52px;text-align:left}
+#form input[type=date]::-webkit-date-and-time-value{margin:0;min-height:52px;text-align:left}
+#form small{display:block;margin-top:6px;font-weight:500;font-size:.82rem;color:#6d5c71}
 #form input::placeholder{color:#6d5c71}
 #form [aria-invalid=true]{border:2px solid #9b1c31!important}
 #form .check{display:flex;gap:12px;font-weight:500;line-height:1.55}.check input{width:24px;height:24px;flex:none;accent-color:var(--roxo)}
@@ -329,7 +333,7 @@ dialog[open]{animation:painel .45s var(--ease)}
  .galeria{grid-template-columns:1fr 1fr;gap:8px}
  .tempos p{padding:18px 8px}.tempos strong{font-size:1.65rem;white-space:nowrap}
  .manut{grid-template-columns:1fr}.difs{grid-template-columns:minmax(0,340px);justify-content:center;gap:14px}
- #form{grid-template-columns:1fr}
+ #form{grid-template-columns:minmax(0,1fr)}
  .tabs button{font-size:.8rem;padding:6px 2px}
  .vt-nome{font-size:1.3rem}.vt-btn{padding:12px 14px}
  .f-grid{grid-template-columns:1fr}

@@ -212,6 +212,7 @@
   document.addEventListener('click', e => {
     const a = e.target.closest('[data-proc]'); if (a) F.proc.value = a.dataset.proc;
   });
+  const base = 'https://api.whatsapp.com/send?phone=5561999530968';
   const regras = [
     ['nome', v => v.trim().split(/\s+/).length >= 2, 'Digite seu nome completo (nome e sobrenome).'],
     ['cpf', cpfOk, 'CPF inválido. Confira os 11 números.'],
@@ -220,8 +221,8 @@
     ['proc', v => v, 'Escolha o procedimento desejado.'],
     ['data', v => v && v >= F.data.min, 'Escolha uma data a partir de hoje.'],
     ['data', v => new Date(v + 'T12:00').getDay() !== 0, 'Domingo o studio está fechado. Escolha outra data.'],
-    ['hora', v => v, 'Escolha o horário preferido.'],
-    ['hora', v => new Date(F.data.value + 'T' + v) > new Date(), 'Esse horário já passou. Escolha outro.'],
+    ['hora', v => v, 'Escolha manhã ou tarde.'],
+    ['hora', v => v !== 'Manhã' || F.data.value !== iso(new Date()) || new Date().getHours() < 12, 'A manhã de hoje já passou. Escolha a tarde ou outro dia.'],
   ];
   form.addEventListener('submit', e => {
     e.preventDefault(); erro.textContent = '';
@@ -231,14 +232,14 @@
     if (alvo) { alvo.setAttribute('aria-invalid', 'true'); erro.textContent = falha ? falha[2] : 'Marque a autorização para continuar.'; alvo.focus(); return; }
     const dados = [
       ['Nome completo', F.nome.value.trim()], ['CPF', F.cpf.value], ['E-mail', F.email.value.trim()], ['Telefone', F.tel.value],
-      ['Procedimento', F.proc.value], ['Data', F.data.value.split('-').reverse().join('/')], ['Horário', F.hora.value],
+      ['Procedimento', F.proc.value], ['Data', F.data.value.split('-').reverse().join('/')], ['Período', F.hora.value],
     ];
     $('#r-dados').replaceChildren(...dados.map(([k, v]) => {
       const d = document.createElement('div'), t = document.createElement('dt'), x = document.createElement('dd');
       t.textContent = k; x.textContent = v; d.append(t, x); return d;
     }));
     const msg = 'Olá, Reyla! Vim pelo site do Studio Rê e quero agendar um serviço. 💜\n\n*Solicitação de agendamento*\n' +
-      dados.map(([k, v]) => `*${k}:* ${v}`).join('\n') + '\n\nAguardo a confirmação do horário.';
+      dados.map(([k, v]) => `*${k}:* ${v}`).join('\n') + '\n\nAguardo a confirmação do horário exato.';
     $('#r-wa').href = base + '&text=' + encodeURIComponent(msg);
     $('#resumo').showModal();
   });

@@ -1,0 +1,77 @@
+{
+  "mostrar": true,
+  "foto": "assets/img/ad-principal.webp",
+  "foto_alt": "Retrato de Adriana Santana, Lash Designer, sentada em uma poltrona com roupa preta",
+  "logo": "assets/brand/logo-creme.png",
+  "logo_alt": "Studio Rê, beleza do olhar",
+  "titulo": "Adriana\n*Santana*",
+  "credenciais": [
+    "Especialista em Extensão de Cílios ✨",
+    "Referência em Fox Eyes 🦊",
+    "Certificada em Saúde Ocular 👁️"
+  ],
+  "whatsapp": "5561985740178",
+  "mensagem": "Olá, Adriana! Vim pelo site do Studio Rê e gostaria de agendar uma extensão de cílios.",
+  "instagram_url": "https://www.instagram.com/adriana_santana_lash_designer",
+  "instagram_nome": "@adriana_santana_lash_designer",
+  "botao": "Agendar com a Adriana",
+  "cargo_schema": "Lash Designer",
+  "titulo_galeria": "Olhares assinados *pela Adriana.*",
+  "texto_galeria": "Toque em uma foto para ampliar ou em um vídeo para assistir com som.",
+  "fotos": [
+    {
+      "foto": "assets/img/ad-f1.webp",
+      "alt": "Extensão de cílios em efeito esticado, olho castanho em close"
+    },
+    {
+      "foto": "assets/img/ad-f2.webp",
+      "alt": "Extensão de cílios volumosa em olho castanho, vista lateral"
+    },
+    {
+      "foto": "assets/img/ad-f3.webp",
+      "alt": "Cliente sorrindo com maquiagem de borboletas brilhantes e cílios alongados"
+    },
+    {
+      "foto": "assets/img/ad-f4.webp",
+      "alt": "Cliente de olhar sereno com extensão de cílios delicada"
+    }
+  ],
+  "videos": [
+    {
+      "arquivo": "assets/ad/v1.mp4",
+      "poster": "assets/ad/v1.webp",
+      "legenda": "vídeo 1 de trabalho da Adriana"
+    },
+    {
+      "arquivo": "assets/ad/v2.mp4",
+      "poster": "assets/ad/v2.webp",
+      "legenda": "vídeo 2 de trabalho da Adriana"
+    },
+    {
+      "arquivo": "assets/ad/v3.mp4",
+      "poster": "assets/ad/v3.webp",
+      "legenda": "vídeo 3 de trabalho da Adriana"
+    },
+    {
+      "arquivo": "assets/ad/v4.mp4",
+      "poster": "assets/ad/v4.webp",
+      "legenda": "vídeo 4 de trabalho da Adriana"
+    }
+  ],
+  "titulo_bastidores": "Nos bastidores do *studio.*",
+  "bastidores": [
+    {
+      "foto": "assets/img/ad-pinca.webp",
+      "alt": "Adriana Santana segurando as ferramentas de extensão de cílios"
+    },
+    {
+      "foto": "assets/img/ad-mascara.webp",
+      "alt": "Adriana Santana ajustando a máscara de proteção no studio"
+    },
+    {
+      "foto": "assets/img/ad-dupla.webp",
+      "alt": "Duas profissionais do studio com óculos de proteção, sorrindo"
+    }
+  ],
+  "botao_final": "Quero um olhar assim"
+}

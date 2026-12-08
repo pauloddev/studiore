@@ -1,0 +1,26 @@
+{
+  "itens": [
+    {
+      "nome": "Design de Sobrancelha personalizado sem tintura",
+      "preco": "R$ 30,00",
+      "ficha": "30 minutos a 1 hora",
+      "descricao": "Nosso design tem o intuito de realçar o que já é lindo.",
+      "foto": "assets/img/r8.webp"
+    },
+    {
+      "nome": "Limpeza Egípcia",
+      "preco": "",
+      "ficha": "Feita com linha",
+      "descricao": "A limpeza egípcia é feita com uma linha: fazemos a limpeza do rosto retirando os pelos da raiz, para que demore o crescimento, e não agride a pele.",
+      "foto": "assets/img/egipcia.webp"
+    },
+    {
+      "nome": "Design de Sobrancelha com Henna",
+      "preco": "R$ 50,00"
+    },
+    {
+      "nome": "Brown Illumination",
+      "preco": "R$ 140,00"
+    }
+  ]
+}

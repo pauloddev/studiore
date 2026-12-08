@@ -1,0 +1,53 @@
+{
+  "itens": [
+    {
+      "nome": "Volume Híbrido RB",
+      "preco": "R$ 160,00",
+      "ficha": "50% dos fios naturais",
+      "descricao": "O volume híbrido RB é uma mistura de fios técnicos trazendo um realce junto com a naturalidade preenchendo 50% dos fios naturais estrategicamente.",
+      "foto": "assets/img/r3.webp"
+    },
+    {
+      "nome": "Volume Brasileiro RB",
+      "preco": "R$ 190,00",
+      "ficha": "70% a 80% dos fios naturais",
+      "descricao": "Muito procurado por trazer a naturalidade na medida certa.\nTrabalho com um fio Y onde na ponta dele abre dando esse aspecto mais natural e traçado, já que o fio passa por cima do outro.\nPreenchimento de 70% a 80% dos fios naturais.",
+      "foto": "assets/img/r5.webp"
+    },
+    {
+      "nome": "Mega Volume RB",
+      "preco": "R$ 220,00",
+      "ficha": "100% dos fios naturais · fios 5W e 6W",
+      "descricao": "É uma técnica mais volumosa com aspecto mais “pretinho”, é preenchido 100% dos fios naturais, e utilizados os fios 5W, 6W, que são os chamados famosos egípcios prensados: 6 fios em uma única base fazendo um leque e deixando o olhar mais valioso.",
+      "foto": "assets/img/r1.webp"
+    },
+    {
+      "nome": "Volume Fox Boss RB",
+      "preco": "R$ 190,00"
+    },
+    {
+      "nome": "Marrom Soft Brown",
+      "preco": "R$ 190,00"
+    },
+    {
+      "nome": "Left Lift RB",
+      "preco": "R$ 120,00"
+    },
+    {
+      "nome": "Efeito Lami RB",
+      "preco": "R$ 160,00"
+    },
+    {
+      "nome": "Efeito Wispy",
+      "preco": "R$ 160,00"
+    },
+    {
+      "nome": "Efeito Sirena",
+      "preco": "R$ 160,00"
+    },
+    {
+      "nome": "Remoção química dos cílios",
+      "preco": "R$ 50,00"
+    }
+  ]
+}

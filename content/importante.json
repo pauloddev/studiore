@@ -1,0 +1,12 @@
+{
+  "mostrar": true,
+  "titulo": "Importante: *leia com atenção*",
+  "regras": [
+    "Por gentileza, evite vir com maquiagem, principalmente se for com rímel.",
+    "Caso use lentes de contato, por favor retirar antes do procedimento.",
+    "Se programe para não se atrasar: tolerância de 10 minutos, assim não prejudicamos a próxima cliente!"
+  ],
+  "botao": "Tirar uma dúvida",
+  "foto": "assets/img/r6.webp",
+  "foto_alt": "Cliente de cabelo cacheado com extensão de cílios, olhar natural"
+}

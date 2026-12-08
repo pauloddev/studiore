@@ -1,0 +1,79 @@
+{
+  "mostrar": true,
+  "titulo": "Dentro do *studio.*",
+  "texto": "Do mapeamento ao abrir dos olhos. Toque para assistir com som.",
+  "selo_padrao": "ver com som",
+  "videos": [
+    {
+      "arquivo": "assets/vid/t10.mp4",
+      "poster": "assets/vid/t10.webp",
+      "legenda": "vídeo 10 do studio",
+      "autoplay": false,
+      "selo": "o passo a passo · 2min52"
+    },
+    {
+      "arquivo": "assets/vid/t7.mp4",
+      "poster": "assets/vid/t7.webp",
+      "legenda": "vídeo 7 do studio",
+      "autoplay": true,
+      "selo": ""
+    },
+    {
+      "arquivo": "assets/vid/t4.mp4",
+      "poster": "assets/vid/t4.webp",
+      "legenda": "vídeo 4 do studio",
+      "autoplay": true,
+      "selo": ""
+    },
+    {
+      "arquivo": "assets/vid/t6.mp4",
+      "poster": "assets/vid/t6.webp",
+      "legenda": "vídeo 6 do studio",
+      "autoplay": true,
+      "selo": ""
+    },
+    {
+      "arquivo": "assets/vid/t9.mp4",
+      "poster": "assets/vid/t9.webp",
+      "legenda": "vídeo 9 do studio",
+      "autoplay": true,
+      "selo": ""
+    },
+    {
+      "arquivo": "assets/vid/t8.mp4",
+      "poster": "assets/vid/t8.webp",
+      "legenda": "vídeo 8 do studio",
+      "autoplay": true,
+      "selo": ""
+    },
+    {
+      "arquivo": "assets/vid/t5.mp4",
+      "poster": "assets/vid/t5.webp",
+      "legenda": "vídeo 5 do studio",
+      "autoplay": true,
+      "selo": ""
+    },
+    {
+      "arquivo": "assets/vid/t3.mp4",
+      "poster": "assets/vid/t3.webp",
+      "legenda": "vídeo 3 do studio",
+      "autoplay": true,
+      "selo": ""
+    },
+    {
+      "arquivo": "assets/vid/t2.mp4",
+      "poster": "assets/vid/t2.webp",
+      "legenda": "vídeo 2 do studio",
+      "autoplay": true,
+      "selo": ""
+    },
+    {
+      "arquivo": "assets/vid/t1.mp4",
+      "poster": "assets/vid/t1.webp",
+      "legenda": "vídeo 1 do studio",
+      "autoplay": true,
+      "selo": ""
+    }
+  ],
+  "botao": "Agendar minha vez"
+}

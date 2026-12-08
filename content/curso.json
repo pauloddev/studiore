@@ -1,0 +1,12 @@
+{
+  "mostrar": true,
+  "foto": "assets/img/aplicacao.webp",
+  "foto_alt": "Aplicação de extensão de cílios fio a fio com pinça",
+  "titulo": "Curso *Lash Designer*",
+  "destaque": "Para quem quer iniciar na profissão.",
+  "lista": [
+    "Curso presencial",
+    "Com certificado"
+  ],
+  "botao": "Quero fazer o curso"
+}

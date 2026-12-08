@@ -1,0 +1,17 @@
+{
+  "mostrar": true,
+  "cartoes": [
+    {
+      "foto": "assets/img/bio.webp",
+      "alt": "Escova, pincel e pinça organizados para o atendimento",
+      "titulo": "Biossegurança",
+      "texto": "Prezamos pelo cuidado e saúde dos nossos clientes mantendo todos os materiais esterilizados e descartados corretamente, assim além de realçar sua beleza, cuidamos do seu bem-estar."
+    },
+    {
+      "foto": "assets/img/cafe.webp",
+      "alt": "Duas clientes tomando café no studio",
+      "titulo": "Experiência",
+      "texto": "Além de realçar sua beleza, ainda servimos um delicioso café para que seu momento seja único, acolhedor e agradável."
+    }
+  ]
+}

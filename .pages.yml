@@ -1,0 +1,1060 @@
+# Painel do Studio Rê (Pages CMS). Cada item abaixo edita um arquivo da pasta content/.
+media:
+- name: fotos
+  label: Fotos e logos
+  input: assets
+  output: /assets
+  extensions:
+  - webp
+  - jpg
+  - jpeg
+  - png
+  rename: safe
+  maxsize: 8MB
+- name: videos
+  label: Vídeos
+  input: assets
+  output: /assets
+  extensions:
+  - mp4
+  - webm
+  rename: safe
+  maxsize: 90MB
+content:
+- name: geral
+  label: ⚙️ Dados do studio, contatos, endereço e cores
+  type: file
+  path: content/geral.json
+  format: json
+  fields:
+  - name: nome
+    label: Nome do studio
+    type: string
+  - name: slogan
+    label: Slogan
+    type: string
+  - name: dominio
+    label: Endereço do site (domínio)
+    type: string
+    description: 'Ex.: https://www.studiore.com.br/ . Usado no Google e na prévia do link.'
+  - name: seo_titulo
+    label: Título que aparece no Google
+    type: string
+  - name: seo_descricao
+    label: Descrição que aparece no Google
+    type: text
+  - name: whatsapp
+    label: WhatsApp (somente números, com 55 + DDD)
+    type: string
+    description: 'Ex.: 5561999530968. Todos os botões de WhatsApp usam este número.'
+  - name: whatsapp_exibicao
+    label: WhatsApp como aparece escrito no rodapé
+    type: string
+    description: 'Ex.: +55 61 9953-0968'
+  - name: instagram_url
+    label: Link do Instagram
+    type: string
+  - name: instagram_nome
+    label: Nome do Instagram (@)
+    type: string
+  - name: pdf_url
+    label: Link do catálogo em PDF
+    type: string
+  - name: ceo_nome
+    label: Nome da CEO
+    type: string
+  - name: ceo_cargo
+    label: Cargo da CEO
+    type: string
+  - name: cnpj
+    label: CNPJ
+    type: string
+  - name: faixa_preco
+    label: Faixa de preço (para o Google)
+    type: string
+    description: 'Ex.: R$ 30 - R$ 220'
+  - name: endereco
+    label: Endereço como aparece no site
+    type: text
+    description: Uma linha por Enter.
+  - name: endereco_busca
+    label: Endereço para o mapa (texto de busca)
+    type: string
+  - name: endereco_rua
+    label: 'Endereço (para o Google): rua e número'
+    type: string
+  - name: endereco_cidade
+    label: Cidade
+    type: string
+  - name: endereco_uf
+    label: Estado (sigla)
+    type: string
+  - name: endereco_cep
+    label: CEP
+    type: string
+  - name: area_atendida
+    label: Região atendida
+    type: string
+  - name: marca
+    label: Logos e ícones
+    type: object
+    fields:
+    - name: logo
+      label: Logo principal (fundo transparente)
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: logo_alt
+      label: Descrição do logo
+      type: string
+    - name: simbolo_claro
+      label: Símbolo claro (cor creme)
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: simbolo_escuro
+      label: Símbolo escuro (cor roxa, usado nos depoimentos)
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: nome_claro
+      label: Nome claro (animação de abertura e topo)
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: assinatura
+      label: Assinatura (animação de abertura)
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: icone
+      label: Ícone da aba do navegador
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: icone_apple
+      label: Ícone para celular (Apple)
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: imagem_compartilhamento
+      label: Imagem da prévia do link (1200x630)
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+      description: Aparece quando o site é enviado no WhatsApp/Instagram.
+  - name: menu
+    label: Textos do menu
+    type: object
+    fields:
+    - name: sobre
+      label: Sobre
+      type: string
+    - name: ceo
+      label: CEO
+      type: string
+    - name: adriana
+      label: Adriana
+      type: string
+    - name: catalogo
+      label: Procedimentos
+      type: string
+    - name: resultados
+      label: Resultados
+      type: string
+    - name: feedbacks
+      label: Feedbacks
+      type: string
+    - name: curso
+      label: Curso
+      type: string
+    - name: local
+      label: Localização
+      type: string
+    - name: botao
+      label: Botão do menu
+      type: string
+    - name: rodape_agendamento
+      label: Link "Agendamento" do rodapé
+      type: string
+  - name: cores
+    label: Cores do site
+    type: object
+    description: 'Use o formato #RRGGBB (ex.: #622266). Mudar aqui muda o site inteiro.'
+    fields:
+    - name: obs
+      label: Fundo escuro principal
+      type: string
+    - name: ameixa
+      label: Roxo bem escuro
+      type: string
+    - name: roxo
+      label: Roxo (destaque)
+      type: string
+    - name: marfim
+      label: Creme claro
+      type: string
+    - name: perola
+      label: Pérola (fundos claros)
+      type: string
+    - name: champ
+      label: Dourado
+      type: string
+    - name: lilas
+      label: Lilás
+      type: string
+    - name: tinta
+      label: Texto escuro
+      type: string
+    - name: suave
+      label: Texto claro suave
+      type: string
+- name: mensagens
+  label: 💬 Mensagens do WhatsApp (por seção)
+  type: file
+  path: content/mensagens.json
+  format: json
+  fields:
+  - name: prefixo
+    label: Início de todas as mensagens
+    type: text
+    description: Vem antes do texto de cada seção.
+  - name: inicio
+    label: Início (topo)
+    type: text
+  - name: sobre
+    label: Sobre
+    type: text
+  - name: ceo
+    label: CEO
+    type: text
+  - name: diferenciais
+    label: Diferenciais
+    type: text
+  - name: experiencia
+    label: Experiência
+    type: text
+  - name: catalogo
+    label: Procedimentos
+    type: text
+  - name: mapping
+    label: Mapping
+    type: text
+  - name: importante
+    label: Importante
+    type: text
+  - name: resultados
+    label: Resultados
+    type: text
+  - name: videos
+    label: Vídeos
+    type: text
+  - name: feedbacks
+    label: Feedbacks
+    type: text
+  - name: curso
+    label: Curso
+    type: text
+  - name: agendar
+    label: Agendamento
+    type: text
+  - name: local
+    label: Localização
+    type: text
+  - name: rodape
+    label: Rodapé
+    type: text
+  - name: duvida_procedimento
+    label: Dúvida sobre um procedimento
+    type: text
+    description: Use {nome} onde o nome do procedimento deve aparecer.
+  - name: formulario_abertura
+    label: 'Formulário: primeira linha da mensagem'
+    type: text
+  - name: formulario_fechamento
+    label: 'Formulário: última linha da mensagem'
+    type: text
+- name: inicio
+  label: 🏠 Início (topo do site)
+  type: file
+  path: content/inicio.json
+  format: json
+  fields:
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: texto
+    label: Texto de apresentação
+    type: text
+  - name: botao_principal
+    label: Botão principal
+    type: string
+  - name: botao_secundario
+    label: Botão secundário
+    type: string
+  - name: foto
+    label: Foto do topo
+    type: image
+    options:
+      media: fotos
+      path: assets/img
+  - name: foto_alt
+    label: Descrição da foto (para acessibilidade e Google)
+    type: string
+  - name: frase
+    label: Frase sobre a foto
+    type: string
+  - name: credenciais
+    label: Faixa de credenciais (uma por item)
+    type: string
+    list: true
+- name: sobre
+  label: 👩 Sobre a Reyla
+  type: file
+  path: content/sobre.json
+  format: json
+  fields:
+  - &id001
+    name: mostrar
+    label: Mostrar esta seção no site?
+    type: boolean
+    default: true
+    description: Desligue para esconder a seção inteira (e o item do menu).
+  - name: foto
+    label: Foto
+    type: image
+    options:
+      media: fotos
+      path: assets/img
+  - name: foto_alt
+    label: Descrição da foto (para acessibilidade e Google)
+    type: string
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: destaque
+    label: Frase em destaque
+    type: text
+  - name: paragrafos
+    label: Parágrafos
+    type: string
+    list: true
+  - name: boas_vindas
+    label: Frase de boas-vindas
+    type: string
+  - name: botao
+    label: Texto do botão
+    type: string
+- name: ceo
+  label: 💎 CEO
+  type: file
+  path: content/ceo.json
+  format: json
+  fields:
+  - *id001
+  - name: cargo
+    label: Cargo (linha pequena)
+    type: string
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: credenciais
+    label: Credenciais
+    type: string
+    list: true
+    description: Escreva {bandeiras} para mostrar as bandeiras Brasil, Rússia e EUA.
+  - name: botao
+    label: Texto do botão
+    type: string
+  - name: link
+    label: Texto do link
+    type: string
+  - name: foto
+    label: Foto
+    type: image
+    options:
+      media: fotos
+      path: assets/img
+  - name: foto_alt
+    label: Descrição da foto (para acessibilidade e Google)
+    type: string
+- name: adriana
+  label: 🦊 Adriana Santana
+  type: file
+  path: content/adriana.json
+  format: json
+  fields:
+  - *id001
+  - name: foto
+    label: Foto principal
+    type: image
+    options:
+      media: fotos
+      path: assets/img
+  - name: foto_alt
+    label: Descrição da foto (para acessibilidade e Google)
+    type: string
+  - name: logo
+    label: Logo (topo da seção)
+    type: image
+    options:
+      media: fotos
+      path: assets/img
+  - name: logo_alt
+    label: Descrição do logo
+    type: string
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: credenciais
+    label: Credenciais
+    type: string
+    list: true
+  - name: whatsapp
+    label: WhatsApp da Adriana (somente números com 55 + DDD)
+    type: string
+  - name: mensagem
+    label: Mensagem do WhatsApp da Adriana
+    type: text
+  - name: instagram_url
+    label: Link do Instagram
+    type: string
+  - name: instagram_nome
+    label: Nome do Instagram
+    type: string
+  - name: botao
+    label: Texto do botão
+    type: string
+  - name: cargo_schema
+    label: Cargo (para o Google)
+    type: string
+  - name: titulo_galeria
+    label: Título da galeria
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: texto_galeria
+    label: Texto da galeria
+    type: string
+  - name: fotos
+    label: Fotos da galeria
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: alt
+      label: Descrição da foto (para acessibilidade e Google)
+      type: string
+    description: Use quantidades múltiplas de 4 (4, 8, 12) para as fotos terminarem alinhadas.
+  - name: videos
+    label: Vídeos da Adriana
+    type: object
+    list: true
+    fields:
+    - name: arquivo
+      label: Vídeo (mp4)
+      type: file
+      options:
+        media: videos
+        path: assets/vid
+    - name: poster
+      label: Capa do vídeo (opcional)
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: legenda
+      label: Descrição do vídeo
+      type: string
+    description: Use quantidades múltiplas de 4.
+  - name: titulo_bastidores
+    label: Título dos bastidores
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: bastidores
+    label: Fotos dos bastidores
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: alt
+      label: Descrição da foto (para acessibilidade e Google)
+      type: string
+    description: Use 3 ou 6 fotos.
+  - name: botao_final
+    label: Texto do botão final
+    type: string
+- name: diferenciais
+  label: ⭐ Diferenciais
+  type: file
+  path: content/diferenciais.json
+  format: json
+  fields:
+  - *id001
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: itens
+    label: Cartões
+    type: object
+    list: true
+    fields:
+    - name: titulo
+      label: Título
+      type: string
+    - name: texto
+      label: Texto
+      type: text
+      description: Escreva {bandeiras} para mostrar as bandeiras.
+- name: experiencia
+  label: ☕ Biossegurança e experiência
+  type: file
+  path: content/experiencia.json
+  format: json
+  fields:
+  - *id001
+  - name: cartoes
+    label: Cartões
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: alt
+      label: Descrição da foto (para acessibilidade e Google)
+      type: string
+    - name: titulo
+      label: Título
+      type: string
+    - name: texto
+      label: Texto
+      type: text
+    description: Mantenha 2 cartões.
+- name: catalogo
+  label: '📋 Procedimentos: textos gerais'
+  type: file
+  path: content/catalogo.json
+  format: json
+  fields:
+  - name: etiqueta
+    label: Etiqueta pequena
+    type: string
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: texto
+    label: Texto
+    type: text
+  - name: tempos
+    label: Tempos de atendimento
+    type: object
+    list: true
+    fields:
+    - name: tempo
+      label: Tempo
+      type: string
+    - name: texto
+      label: Texto
+      type: text
+  - name: aba_cilios
+    label: Nome da aba 1
+    type: string
+  - name: aba_sobrancelhas
+    label: Nome da aba 2
+    type: string
+  - name: aba_manutencoes
+    label: Nome da aba 3
+    type: string
+  - name: titulo_manutencoes
+    label: Título das manutenções
+    type: string
+  - name: botao_agendar
+    label: Botão "Agendar este"
+    type: string
+  - name: botao_duvida
+    label: Botão "Tirar dúvida"
+    type: string
+  - name: sem_valor
+    label: Texto quando não há preço
+    type: string
+  - name: sem_descricao
+    label: Texto quando o procedimento não tem descrição
+    type: text
+  - name: botao_pdf
+    label: Botão do PDF
+    type: string
+- name: cilios
+  label: '👁️ Procedimentos: Cílios (preços)'
+  type: file
+  path: content/cilios.json
+  format: json
+  fields:
+  - name: itens
+    label: Procedimentos de cílios
+    type: object
+    list: true
+    fields:
+    - name: nome
+      label: Nome do procedimento
+      type: string
+    - name: preco
+      label: Preço
+      type: string
+      description: 'Ex.: R$ 160,00. Deixe vazio para "Valor não informado".'
+    - name: ficha
+      label: Linha de destaque (opcional)
+      type: string
+    - name: descricao
+      label: Descrição (opcional)
+      type: text
+      description: Um parágrafo por linha.
+    - name: foto
+      label: Foto (opcional)
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+      description: Sem foto, aparece o símbolo do studio.
+    - name: alt
+      label: Descrição da foto (opcional)
+      type: string
+    description: Para adicionar um serviço, clique em adicionar. A ordem aqui é a ordem no site.
+- name: sobrancelhas
+  label: '✨ Procedimentos: Sobrancelhas (preços)'
+  type: file
+  path: content/sobrancelhas.json
+  format: json
+  fields:
+  - name: itens
+    label: Procedimentos de sobrancelhas
+    type: object
+    list: true
+    fields:
+    - name: nome
+      label: Nome do procedimento
+      type: string
+    - name: preco
+      label: Preço
+      type: string
+      description: 'Ex.: R$ 160,00. Deixe vazio para "Valor não informado".'
+    - name: ficha
+      label: Linha de destaque (opcional)
+      type: string
+    - name: descricao
+      label: Descrição (opcional)
+      type: text
+      description: Um parágrafo por linha.
+    - name: foto
+      label: Foto (opcional)
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+      description: Sem foto, aparece o símbolo do studio.
+    - name: alt
+      label: Descrição da foto (opcional)
+      type: string
+- name: manutencoes
+  label: '🔁 Procedimentos: Manutenções (preços)'
+  type: file
+  path: content/manutencoes.json
+  format: json
+  fields:
+  - name: itens
+    label: Manutenções
+    type: object
+    list: true
+    fields:
+    - name: nome
+      label: Nome
+      type: string
+    - name: linhas
+      label: Prazos e preços
+      type: object
+      list: true
+      fields:
+      - name: prazo
+        label: Prazo
+        type: string
+      - name: preco
+        label: Preço
+        type: string
+    description: Use 10 ou 5 cartões para ficarem alinhados.
+- name: mapping
+  label: 🎯 Mapping
+  type: file
+  path: content/mapping.json
+  format: json
+  fields:
+  - *id001
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: texto
+    label: Texto
+    type: text
+  - name: cartoes
+    label: Cartões
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: alt
+      label: Descrição da foto (para acessibilidade e Google)
+      type: string
+    - name: titulo
+      label: Título
+      type: string
+    - name: texto
+      label: Texto
+      type: text
+    description: Mantenha 3 cartões.
+  - name: botao
+    label: Texto do botão
+    type: string
+- name: importante
+  label: ⚠️ Importante (orientações)
+  type: file
+  path: content/importante.json
+  format: json
+  fields:
+  - *id001
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: regras
+    label: Orientações (uma por item)
+    type: string
+    list: true
+  - name: botao
+    label: Texto do botão
+    type: string
+  - name: foto
+    label: Foto
+    type: image
+    options:
+      media: fotos
+      path: assets/img
+  - name: foto_alt
+    label: Descrição da foto (para acessibilidade e Google)
+    type: string
+- name: resultados
+  label: 📸 Resultados (galeria)
+  type: file
+  path: content/resultados.json
+  format: json
+  fields:
+  - *id001
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: texto
+    label: Texto
+    type: string
+  - name: fotos
+    label: Fotos
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: alt
+      label: Descrição da foto (para acessibilidade e Google)
+      type: string
+    description: Use quantidades múltiplas de 3 (6, 9, 12) para a galeria ficar alinhada.
+  - name: botao
+    label: Texto do botão
+    type: string
+- name: videos
+  label: 🎬 Vídeos do studio
+  type: file
+  path: content/videos.json
+  format: json
+  fields:
+  - *id001
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: texto
+    label: Texto
+    type: string
+  - name: selo_padrao
+    label: Texto do botão sobre o vídeo
+    type: string
+  - name: videos
+    label: Vídeos
+    type: object
+    list: true
+    fields:
+    - name: arquivo
+      label: Vídeo (mp4)
+      type: file
+      options:
+        media: videos
+        path: assets/vid
+      description: Vídeos até 90 MB. Prefira formato vertical.
+    - name: poster
+      label: Capa do vídeo (opcional)
+      type: image
+      options:
+        media: fotos
+        path: assets/img
+    - name: legenda
+      label: Descrição do vídeo
+      type: string
+    - name: autoplay
+      label: Toca sozinho (sem som)?
+      type: boolean
+      default: true
+    - name: selo
+      label: Texto especial sobre este vídeo (opcional)
+      type: string
+  - name: botao
+    label: Texto do botão
+    type: string
+- name: feedbacks
+  label: 💜 Depoimentos das clientes
+  type: file
+  path: content/feedbacks.json
+  format: json
+  fields:
+  - *id001
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: texto
+    label: Texto
+    type: string
+  - name: depoimentos
+    label: Depoimentos
+    type: object
+    list: true
+    fields:
+    - name: texto
+      label: Depoimento
+      type: text
+    - name: autor
+      label: Quem enviou
+      type: string
+      description: 'Ex.: Cliente Studio Rê'
+  - name: botao
+    label: Texto do botão
+    type: string
+- name: curso
+  label: 🎓 Curso Lash Designer
+  type: file
+  path: content/curso.json
+  format: json
+  fields:
+  - *id001
+  - name: foto
+    label: Foto
+    type: image
+    options:
+      media: fotos
+      path: assets/img
+  - name: foto_alt
+    label: Descrição da foto (para acessibilidade e Google)
+    type: string
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: destaque
+    label: Frase em destaque
+    type: string
+  - name: lista
+    label: Lista
+    type: string
+    list: true
+  - name: botao
+    label: Texto do botão
+    type: string
+- name: agendamento
+  label: 🗓️ Agendamento (formulário)
+  type: file
+  path: content/agendamento.json
+  format: json
+  fields:
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: texto
+    label: Texto
+    type: text
+  - name: aviso_destaque
+    label: Aviso em destaque
+    type: string
+  - name: aviso_linha
+    label: Linha do aviso
+    type: string
+  - name: conversar
+    label: Texto "Prefere só conversar?"
+    type: string
+  - name: botao_whatsapp
+    label: Botão do WhatsApp
+    type: string
+  - name: campo_nome
+    label: 'Campo: nome'
+    type: string
+  - name: campo_cpf
+    label: 'Campo: CPF'
+    type: string
+  - name: campo_telefone
+    label: 'Campo: telefone'
+    type: string
+  - name: campo_email
+    label: 'Campo: e-mail'
+    type: string
+  - name: campo_procedimento
+    label: 'Campo: procedimento'
+    type: string
+  - name: selecione
+    label: Texto "Selecione"
+    type: string
+  - name: campo_data
+    label: 'Campo: data'
+    type: string
+  - name: campo_horario
+    label: 'Campo: horário'
+    type: string
+  - name: periodos
+    label: Períodos do dia
+    type: string
+    list: true
+    description: O primeiro deve ser a manhã.
+  - name: dica_horario
+    label: Dica do horário
+    type: string
+  - name: autorizacao
+    label: Texto da autorização
+    type: text
+  - name: botao_enviar
+    label: Botão de enviar
+    type: string
+- name: local
+  label: 📍 Localização e horários
+  type: file
+  path: content/local.json
+  format: json
+  fields:
+  - *id001
+  - name: titulo
+    label: Título
+    type: text
+    description: Use *asteriscos* para destacar palavras (fica em itálico dourado). Enter quebra a linha.
+  - name: atendimento_titulo
+    label: Título da tabela de horários
+    type: string
+  - name: horarios
+    label: Horários
+    type: object
+    list: true
+    fields:
+    - name: dia
+      label: Dia
+      type: string
+    - name: info
+      label: Informação
+      type: string
+  - name: botao_google
+    label: Botão do Google Maps
+    type: string
+  - name: botao_apple
+    label: Botão do Apple Maps
+    type: string
+  - name: busca_mapa
+    label: Nome do local para o mapa
+    type: text
+    description: Texto usado para achar o studio no Google Maps.
+  - name: google_place_id
+    label: Código do local no Google (Place ID)
+    type: string
+  - name: apple_maps_url
+    label: Link do Apple Maps
+    type: string
+- name: rodape
+  label: 🔻 Rodapé
+  type: file
+  path: content/rodape.json
+  format: json
+  fields:
+  - name: agradecimento
+    label: Frase de agradecimento
+    type: string
+  - name: agradecimento_texto
+    label: Texto abaixo
+    type: string
+  - name: titulo_navegacao
+    label: 'Título: navegação'
+    type: string
+  - name: titulo_links
+    label: 'Título: links úteis'
+    type: string
+  - name: link_whatsapp
+    label: Link do WhatsApp
+    type: string
+    description: Use {numero} para o número.
+  - name: link_instagram
+    label: Link do Instagram
+    type: string
+  - name: link_local
+    label: Link da localização
+    type: string
+  - name: link_pdf
+    label: Link do PDF
+    type: string
+  - name: titulo_studio
+    label: Título do bloco do studio
+    type: string
+  - name: botao_topo
+    label: Botão voltar ao topo
+    type: string
+  - name: copyright
+    label: Direitos autorais
+    type: string
+settings:
+  content:
+    merge: true

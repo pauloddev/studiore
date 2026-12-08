@@ -1,0 +1,134 @@
+{
+  "itens": [
+    {
+      "nome": "Híbrido RB",
+      "linhas": [
+        {
+          "prazo": "20 dias",
+          "preco": "R$ 110,00"
+        },
+        {
+          "prazo": "30 dias",
+          "preco": "R$ 120,00"
+        }
+      ]
+    },
+    {
+      "nome": "Brasileiro RB",
+      "linhas": [
+        {
+          "prazo": "30 dias",
+          "preco": "R$ 120,00"
+        },
+        {
+          "prazo": "20 dias",
+          "preco": "R$ 130,00"
+        }
+      ]
+    },
+    {
+      "nome": "Mega RB",
+      "linhas": [
+        {
+          "prazo": "20 dias",
+          "preco": "R$ 130,00"
+        },
+        {
+          "prazo": "30 dias",
+          "preco": "R$ 140,00"
+        }
+      ]
+    },
+    {
+      "nome": "Fox RB",
+      "linhas": [
+        {
+          "prazo": "20 dias",
+          "preco": "R$ 120,00"
+        },
+        {
+          "prazo": "30 dias",
+          "preco": "R$ 130,00"
+        }
+      ]
+    },
+    {
+      "nome": "Volume Soft Brown",
+      "linhas": [
+        {
+          "prazo": "20 dias",
+          "preco": "R$ 120,00"
+        },
+        {
+          "prazo": "30 dias",
+          "preco": "R$ 130,00"
+        }
+      ]
+    },
+    {
+      "nome": "Efeito Lami",
+      "linhas": [
+        {
+          "prazo": "20 dias",
+          "preco": "R$ 110,00"
+        },
+        {
+          "prazo": "30 dias",
+          "preco": "R$ 120,00"
+        }
+      ]
+    },
+    {
+      "nome": "Efeito Sirena",
+      "linhas": [
+        {
+          "prazo": "20 dias",
+          "preco": "R$ 110,00"
+        },
+        {
+          "prazo": "30 dias",
+          "preco": "R$ 120,00"
+        }
+      ]
+    },
+    {
+      "nome": "Wispy",
+      "linhas": [
+        {
+          "prazo": "20 dias",
+          "preco": "R$ 110,00"
+        },
+        {
+          "prazo": "30 dias",
+          "preco": "R$ 120,00"
+        }
+      ]
+    },
+    {
+      "nome": "Left Lift RB",
+      "linhas": [
+        {
+          "prazo": "42 dias",
+          "preco": "R$ 120,00"
+        },
+        {
+          "prazo": "Após 42 dias",
+          "preco": "R$ 140,00"
+        }
+      ]
+    },
+    {
+      "nome": "Brown Illumination",
+      "linhas": [
+        {
+          "prazo": "42 dias",
+          "preco": "R$ 110,00"
+        },
+        {
+          "prazo": "Após 42 dias",
+          "preco": "R$ 120,00"
+        }
+      ]
+    }
+  ]
+}

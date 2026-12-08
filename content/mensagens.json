@@ -1,0 +1,21 @@
+{
+  "prefixo": "Olá, Reyla! Vim pelo site do Studio Rê. ",
+  "inicio": "Gostaria de agendar um horário.",
+  "sobre": "Li a sua história e gostaria de saber mais sobre o seu atendimento.",
+  "ceo": "Conheci a sua trajetória como Lash Designer & Educadora e gostaria de falar com você.",
+  "diferenciais": "Vi as suas especializações (LedLash e saúde ocular) e gostaria de saber mais.",
+  "experiencia": "Gostaria de saber mais sobre o atendimento e a biossegurança do studio.",
+  "catalogo": "Estou vendo o catálogo de procedimentos e gostaria de ajuda para escolher.",
+  "mapping": "Gostaria de saber qual mapping combina mais com o meu olhar.",
+  "importante": "Tenho uma dúvida sobre os cuidados antes do procedimento.",
+  "resultados": "Vi a galeria de resultados e quero um olhar assim. Pode me ajudar?",
+  "videos": "Assisti aos vídeos do studio e gostaria de agendar.",
+  "feedbacks": "Li os feedbacks das clientes e também quero agendar o meu horário.",
+  "curso": "Tenho interesse no Curso Lash Designer (presencial, com certificado). Pode me enviar as informações sobre o curso?",
+  "agendar": "Quero agendar um horário.",
+  "local": "Gostaria de confirmar a localização do studio.",
+  "rodape": "Gostaria de falar com o Studio Rê.",
+  "duvida_procedimento": "Tenho uma dúvida sobre o procedimento {nome}.",
+  "formulario_abertura": "Olá, Reyla! Vim pelo site do Studio Rê e quero agendar um serviço. 💜",
+  "formulario_fechamento": "Aguardo a confirmação do horário exato."
+}

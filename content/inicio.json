@@ -1,0 +1,15 @@
+{
+  "titulo": "Extensão de cílios desenhada para o *seu olhar.*",
+  "texto": "Com Reyla Barbosa, Lash Designer & Educadora, pioneira LedLash certificada e com especialização em saúde ocular. Em Cristalina, Goiás.",
+  "botao_principal": "Agendar meu horário",
+  "botao_secundario": "Conhecer os procedimentos",
+  "foto": "assets/img/hero.webp",
+  "foto_alt": "Profissional de blazer preto e luvas segurando pinças de extensão de cílios",
+  "frase": "Moldando e transformando olhares!",
+  "credenciais": [
+    "Pioneira LedLash certificada",
+    "Especialização em saúde ocular",
+    "Certificação Brasil · Rússia · EUA",
+    "Lash Designer & Educadora"
+  ]
+}

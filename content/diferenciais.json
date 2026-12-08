@@ -1,0 +1,22 @@
+{
+  "mostrar": true,
+  "titulo": "Técnica que se *estuda,* cuidado que se sente.",
+  "itens": [
+    {
+      "titulo": "Pioneira LedLash certificada",
+      "texto": "Reyla Barbosa é pioneira certificada em LedLash."
+    },
+    {
+      "titulo": "Especialização em saúde ocular",
+      "texto": "Especialização que faz parte da formação de Reyla Barbosa."
+    },
+    {
+      "titulo": "Brasil, Rússia e Estados Unidos",
+      "texto": "Certificação {bandeiras}"
+    },
+    {
+      "titulo": "Lash Designer e Educadora",
+      "texto": "Atende clientes e também ensina quem quer iniciar na profissão."
+    }
+  ]
+}

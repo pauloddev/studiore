@@ -1,0 +1,48 @@
+{
+  "mostrar": true,
+  "titulo": "Nas palavras de *quem sentou na cadeira.*",
+  "texto": "Mensagens enviadas por clientes do Studio Rê.",
+  "depoimentos": [
+    {
+      "texto": "Reyla, tô de cara com os cílios da Jhe, estão cheinhos até hoje, não vi cair nem um fio. Você é fera no que faz, viu? Isso é um sinal de que há amor e dedicação no que faz. Parabéns pelo profissionalismo! Contando os dias para chegar meu dia de ficar ciluda.",
+      "autor": "Cliente Studio Rê"
+    },
+    {
+      "texto": "Muito obrigada, eu estava me sentindo feia demais, minha autoestima tava pra baixo do fundo do poço e já saí daí me sentindo outra pessoa.",
+      "autor": "Cliente Studio Rê"
+    },
+    {
+      "texto": "Olha a perfeição desse cílios. Apaixonada até hoje. Meu olhar é outro, obrigada por ter feito do jeito que eu sempre quis.",
+      "autor": "Cliente Studio Rê"
+    },
+    {
+      "texto": "Nunca tive muita vontade de usar, mas fui vendo seu trabalho e fiquei encantada, muda muito o olhar.",
+      "autor": "Cliente Studio Rê"
+    },
+    {
+      "texto": "Ficou maravilhoso. Parabéns pelo trabalho.",
+      "autor": "Cliente Studio Rê"
+    },
+    {
+      "texto": "O meu hoje já tava perguntando que dia que eu ia fazer, ele acha lindo e eu amo a ideia dele querer pagar.",
+      "autor": "Cliente Studio Rê"
+    },
+    {
+      "texto": "Tô tão feliz com meus cílios, não me deu nem uma alergia e nem precisei tomar o antialérgico.",
+      "autor": "Cliente Studio Rê"
+    },
+    {
+      "texto": "Nossa mulher, eu amei demais. Tô apaixonada no seu trabalho. Muito perfeito.",
+      "autor": "Cliente Studio Rê"
+    },
+    {
+      "texto": "Obrigada pelo atendimento de milhões! Parabéns, estou muito encantada.",
+      "autor": "Cliente Studio Rê"
+    },
+    {
+      "texto": "Muito obrigada, Deus abençoe, eu amei, obrigada mesmo.",
+      "autor": "Cliente Studio Rê"
+    }
+  ],
+  "botao": "Também quero"
+}

@@ -1,0 +1,13 @@
+{
+  "mostrar": true,
+  "foto": "assets/img/sobre.webp",
+  "foto_alt": "Reyla Barbosa refletida em um espelho rosa, diante da parede de flores do studio",
+  "titulo": "Prazer! Me chamo *Reyla Barbosa.*",
+  "destaque": "Sou Lash Designer há mais de 6 anos, sou especialista em realçar o olhar com técnica, elegância e precisão.",
+  "paragrafos": [
+    "Além de atuar como Lash, também dou cursos na área para quem quer iniciar na profissão.",
+    "No Studio Rê somos especialistas em realçar o seu olhar: extensão de cílios e design de sobrancelha."
+  ],
+  "boas_vindas": "Bem-vinda (o).",
+  "botao": "Conversar com a Reyla"
+}

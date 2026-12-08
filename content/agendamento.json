@@ -1,0 +1,23 @@
+{
+  "titulo": "Agende o seu *horário.*",
+  "texto": "Preencha os dados, confira o resumo e envie a solicitação pelo WhatsApp. O horário fica reservado somente depois da confirmação do studio.",
+  "aviso_destaque": "Somente com hora marcada.",
+  "aviso_linha": "Segunda a sábado. Domingo fechado.",
+  "conversar": "Prefere só conversar?",
+  "botao_whatsapp": "Chamar no WhatsApp",
+  "campo_nome": "Nome completo",
+  "campo_cpf": "CPF",
+  "campo_telefone": "Telefone com DDD",
+  "campo_email": "E-mail",
+  "campo_procedimento": "Procedimento desejado",
+  "selecione": "Selecione",
+  "campo_data": "Data",
+  "campo_horario": "Horário preferido",
+  "periodos": [
+    "Manhã",
+    "Tarde"
+  ],
+  "dica_horario": "A Reyla confirma o horário exato pelo WhatsApp.",
+  "autorizacao": "Autorizo o uso destes dados somente para o meu agendamento. Eles são enviados pelo meu WhatsApp ao Studio Rê e não ficam guardados neste site.",
+  "botao_enviar": "Revisar agendamento"
+}

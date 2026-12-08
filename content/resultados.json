@@ -1,0 +1,44 @@
+{
+  "mostrar": true,
+  "titulo": "Resultados de *perto.*",
+  "texto": "Toque em uma foto para ampliar.",
+  "fotos": [
+    {
+      "foto": "assets/img/r1.webp",
+      "alt": "Extensão de cílios volumosa em olho castanho, close"
+    },
+    {
+      "foto": "assets/img/r2.webp",
+      "alt": "Extensão de cílios em olho castanho com sobrancelha desenhada, vista lateral"
+    },
+    {
+      "foto": "assets/img/r3.webp",
+      "alt": "Extensão de cílios de efeito natural em olho castanho"
+    },
+    {
+      "foto": "assets/img/r4.webp",
+      "alt": "Mapeamento dos fios com pinça durante a extensão de cílios"
+    },
+    {
+      "foto": "assets/img/r5.webp",
+      "alt": "Extensão de cílios de efeito wispy em olho castanho"
+    },
+    {
+      "foto": "assets/img/r6.webp",
+      "alt": "Cliente de cabelo cacheado com extensão de cílios e sobrancelha desenhada"
+    },
+    {
+      "foto": "assets/img/r7.webp",
+      "alt": "Extensão de cílios e design de sobrancelha em olho castanho"
+    },
+    {
+      "foto": "assets/img/r8.webp",
+      "alt": "Cliente sorrindo com extensão de cílios e sobrancelha desenhada"
+    },
+    {
+      "foto": "assets/img/r9.webp",
+      "alt": "Extensão de cílios volumosa em olho castanho, vista lateral"
+    }
+  ],
+  "botao": "Quero um olhar assim"
+}

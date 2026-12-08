@@ -212,7 +212,8 @@
   document.addEventListener('click', e => {
     const a = e.target.closest('[data-proc]'); if (a) F.proc.value = a.dataset.proc;
   });
-  const base = 'https://api.whatsapp.com/send?phone=5561999530968';
+  const SITE = window.SITE || {};
+  const base = 'https://api.whatsapp.com/send?phone=' + (SITE.fone || '5561999530968');
   const regras = [
     ['nome', v => v.trim().split(/\s+/).length >= 2, 'Digite seu nome completo (nome e sobrenome).'],
     ['cpf', cpfOk, 'CPF inválido. Confira os 11 números.'],
@@ -222,7 +223,7 @@
     ['data', v => v && v >= F.data.min, 'Escolha uma data a partir de hoje.'],
     ['data', v => new Date(v + 'T12:00').getDay() !== 0, 'Domingo o studio está fechado. Escolha outra data.'],
     ['hora', v => v, 'Escolha manhã ou tarde.'],
-    ['hora', v => v !== 'Manhã' || F.data.value !== iso(new Date()) || new Date().getHours() < 12, 'A manhã de hoje já passou. Escolha a tarde ou outro dia.'],
+    ['hora', v => v !== (SITE.manha || 'Manhã') || F.data.value !== iso(new Date()) || new Date().getHours() < 12, 'A manhã de hoje já passou. Escolha a tarde ou outro dia.'],
   ];
   form.addEventListener('submit', e => {
     e.preventDefault(); erro.textContent = '';
@@ -238,8 +239,8 @@
       const d = document.createElement('div'), t = document.createElement('dt'), x = document.createElement('dd');
       t.textContent = k; x.textContent = v; d.append(t, x); return d;
     }));
-    const msg = 'Olá, Reyla! Vim pelo site do Studio Rê e quero agendar um serviço. 💜\n\n*Solicitação de agendamento*\n' +
-      dados.map(([k, v]) => `*${k}:* ${v}`).join('\n') + '\n\nAguardo a confirmação do horário exato.';
+    const msg = (SITE.abertura || 'Olá, Reyla! Vim pelo site do Studio Rê e quero agendar um serviço. 💜') + '\n\n*Solicitação de agendamento*\n' +
+      dados.map(([k, v]) => `*${k}:* ${v}`).join('\n') + '\n\n' + (SITE.fechamento || 'Aguardo a confirmação do horário exato.');
     $('#r-wa').href = base + '&text=' + encodeURIComponent(msg);
     $('#resumo').showModal();
   });

@@ -1,0 +1,26 @@
+{
+  "mostrar": true,
+  "titulo": "Cada olhar pede um *mapping.*",
+  "texto": "Trabalhamos com todos os tipos de olhares e diversos mapeamentos.",
+  "cartoes": [
+    {
+      "foto": "assets/img/r9.webp",
+      "alt": "Olho grande com extensão de cílios",
+      "titulo": "Olhares grandes",
+      "texto": "Mapping esquilo e gatinhos."
+    },
+    {
+      "foto": "assets/img/r2.webp",
+      "alt": "Olho pequeno com extensão de cílios",
+      "titulo": "Olhares pequenos",
+      "texto": "O mapping de boneca tem o intuito de abrir o olhar."
+    },
+    {
+      "foto": "assets/img/r7.webp",
+      "alt": "Olho médio com extensão de cílios",
+      "titulo": "Olhares médios",
+      "texto": "Qualquer mapping se encaixa bem."
+    }
+  ],
+  "botao": "Descobrir o meu mapping"
+}

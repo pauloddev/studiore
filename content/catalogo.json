@@ -1,0 +1,24 @@
+{
+  "etiqueta": "Procedimentos",
+  "titulo": "Escolha como o seu olhar vai ser *desenhado.*",
+  "texto": "Procedimentos personalizados para cada cliente, com técnicas especiais para valorizar ainda mais a sua beleza natural.",
+  "tempos": [
+    {
+      "tempo": "1h30 a 2h",
+      "texto": "Extensão de cílios, dependendo da quantidade de fios de cada cliente."
+    },
+    {
+      "tempo": "30min a 1h",
+      "texto": "Design de sobrancelhas."
+    }
+  ],
+  "aba_cilios": "Cílios",
+  "aba_sobrancelhas": "Sobrancelhas",
+  "aba_manutencoes": "Manutenções",
+  "titulo_manutencoes": "Manutenções de extensão de cílios e Brown Illumination",
+  "botao_agendar": "Agendar este",
+  "botao_duvida": "Tirar dúvida",
+  "sem_valor": "Valor não informado",
+  "sem_descricao": "Quer saber como é este procedimento? Fale com o studio pelo WhatsApp.",
+  "botao_pdf": "Baixar a lista completa em PDF"
+}
